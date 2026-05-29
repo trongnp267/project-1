@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Danh sách tour</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -37,6 +43,9 @@
             <div class="inner-wrap">
                 <div class="inner-icon-menu">
                     <img src="assets/images/icon-menu.svg" alt="">
+                </div>
+                <div class="box-overlay">
+                  <i class="fa-solid fa-circle-xmark"></i>
                 </div>
                 <a href="#" class="inner-logo">
                     <img src="assets/images/Logo.svg" alt="28.TRAVEL">
@@ -187,6 +196,9 @@
                         <button class="inner-button">Áp Dụng</button>
                     </div>
                     <!-- Hết Bộ Lộc -->
+                </div>
+                <div class="box-overlay">
+                  <i class="fa-solid fa-circle-xmark"></i>
                 </div>
                 <div class="inner-right">
                     <h2 class="inner-title">
@@ -501,8 +513,8 @@
                 <div class="inner-text">
                     Đăng ký ngay để không bỏ lỡ các chương trình của chúng tôi
                 </div>
-                <form action="" class="inner-form">
-                    <input type="email" placeholder="Nhập email của bạn...">
+                <form action="" class="inner-form" id="emailForm">
+                    <input type="email" placeholder="Nhập email của bạn..." id="email">
                     <button>Đăng Ký Ngay</button>
                 </form>
             </div>
@@ -553,6 +565,12 @@
         <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
     </ul>
     <!-- End Box Contact -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.js"></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

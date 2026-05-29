@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chi tiết tour</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -37,6 +43,9 @@
             <div class="inner-wrap">
                 <div class="inner-icon-menu">
                     <img src="assets/images/icon-menu.svg" alt="">
+                </div>
+                <div class="box-overlay">
+                  <i class="fa-solid fa-circle-xmark"></i>
                 </div>
                 <a href="#" class="inner-logo">
                     <img src="assets/images/Logo.svg" alt="28.TRAVEL">
@@ -130,13 +139,54 @@
                     <!-- Danh sách ảnh -->
                     <div class="box-images">
                         <div class="inner-main">
-                            <img src="assets/images/banner-4.jpg" alt="">
+                            <div class="swiper swiper-images-main">
+                              <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-1.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-2.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-3.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-4.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-5.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-6.jpg" />
+                                </div>
+                              </div>
+                              <div class="swiper-button-next"></div>
+                              <div class="swiper-button-prev"></div>
+                            </div>
                         </div>
                         <div class="inner-thumb">
-                            <img src="assets/images/banner-5.jpg" alt="">
-                            <img src="assets/images/banner-6.jpg" alt="">
-                            <img src="assets/images/banner-7.jpg" alt="">
-                            <img src="assets/images/banner-8.jpg" alt="">
+                            <div class="swiper swiper-images-thumb">
+                              <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-1.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-2.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-3.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-4.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-5.jpg" />
+                                </div>
+                                <div class="swiper-slide">
+                                  <img src="https://swiperjs.com/demos/images/abstract-6.jpg" />
+                                </div>
+                              </div>
+                            </div>
                         </div>
                     </div>
                     <!-- Hết Danh sách ảnh -->
@@ -146,6 +196,70 @@
                             Thông Tin Tour
                         </h2>
                         <div class="inner-content">
+                            <div class="inner-desc">
+                                Nói về dịch vụ, chắc chắn rồi, với một tiêu chí của một khách sạn 5 sao đẳng cấp, mình
+                                tin
+                                rằng Indochine Palace đủ để cho bạn đánh giá 6 sao. Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi… tất tần tật các dịch vụ mà bạn mong muốn đều có
+                                ở
+                                đây.. Từ nhà hàng, cà phê, đến trung tâm thể dục thể thao hiện đại đến Spa, xông hơi…
+                                tất
+                                tần tật các dịch vụ mà bạn mong muốn đều có ở đây. . Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi…
+                            </div>
+                            <div class="inner-image">
+                                <img src="assets/images/banner-5.jpg" alt="">
+                            </div>
+                            <div class="inner-desc">
+                                Nói về dịch vụ, chắc chắn rồi, với một tiêu chí của một khách sạn 5 sao đẳng cấp, mình
+                                tin
+                                rằng Indochine Palace đủ để cho bạn đánh giá 6 sao. Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi… tất tần tật các dịch vụ mà bạn mong muốn đều có
+                                ở
+                                đây.. Từ nhà hàng, cà phê, đến trung tâm thể dục thể thao hiện đại đến Spa, xông hơi…
+                                tất
+                                tần tật các dịch vụ mà bạn mong muốn đều có ở đây. . Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi…
+                            </div>
+                            <div class="inner-image">
+                                <img src="assets/images/banner-5.jpg" alt="">
+                            </div>
+                            <div class="inner-desc">
+                                Nói về dịch vụ, chắc chắn rồi, với một tiêu chí của một khách sạn 5 sao đẳng cấp, mình
+                                tin
+                                rằng Indochine Palace đủ để cho bạn đánh giá 6 sao. Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi… tất tần tật các dịch vụ mà bạn mong muốn đều có
+                                ở
+                                đây.. Từ nhà hàng, cà phê, đến trung tâm thể dục thể thao hiện đại đến Spa, xông hơi…
+                                tất
+                                tần tật các dịch vụ mà bạn mong muốn đều có ở đây. . Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi…
+                            </div>
+                            <div class="inner-image">
+                                <img src="assets/images/banner-5.jpg" alt="">
+                            </div>
+                            <div class="inner-desc">
+                                Nói về dịch vụ, chắc chắn rồi, với một tiêu chí của một khách sạn 5 sao đẳng cấp, mình
+                                tin
+                                rằng Indochine Palace đủ để cho bạn đánh giá 6 sao. Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi… tất tần tật các dịch vụ mà bạn mong muốn đều có
+                                ở
+                                đây.. Từ nhà hàng, cà phê, đến trung tâm thể dục thể thao hiện đại đến Spa, xông hơi…
+                                tất
+                                tần tật các dịch vụ mà bạn mong muốn đều có ở đây. . Từ nhà hàng, cà phê, đến trung tâm
+                                thể
+                                dục thể thao hiện đại đến Spa, xông hơi…
+                            </div>
+                            <div class="inner-image">
+                                <img src="assets/images/banner-5.jpg" alt="">
+                            </div>
                             <div class="inner-desc">
                                 Nói về dịch vụ, chắc chắn rồi, với một tiêu chí của một khách sạn 5 sao đẳng cấp, mình
                                 tin
@@ -376,8 +490,8 @@
                 <div class="inner-text">
                     Đăng ký ngay để không bỏ lỡ các chương trình của chúng tôi
                 </div>
-                <form action="" class="inner-form">
-                    <input type="email" placeholder="Nhập email của bạn...">
+                <form action="" class="inner-form" id="emailForm">
+                    <input type="email" placeholder="Nhập email của bạn..." id="email">
                     <button>Đăng Ký Ngay</button>
                 </form>
             </div>
@@ -428,6 +542,12 @@
         <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
     </ul>
     <!-- End Box Contact -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.js"></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

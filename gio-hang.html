@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Giỏ hàng</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -37,6 +43,9 @@
             <div class="inner-wrap">
                 <div class="inner-icon-menu">
                     <img src="assets/images/icon-menu.svg" alt="">
+                </div>
+                <div class="box-overlay">
+                  <i class="fa-solid fa-circle-xmark"></i>
                 </div>
                 <a href="#" class="inner-logo">
                     <img src="assets/images/Logo.svg" alt="28.TRAVEL">
@@ -224,8 +233,8 @@
                     </div>
                 </div>
                 <div class="inner-coupon">
-                    <form action="" class="inner-form">
-                        <input type="text" name="" id="" placeholder="Nhập mã giảm giá...">
+                    <form action="" class="inner-form" id="couponForm">
+                        <input type="text" name="coupon" id="coupon" placeholder="Nhập mã giảm giá...">
                         <button>
                             Dùng Mã
                         </button>
@@ -265,19 +274,19 @@
     <!-- Section 12 -->
      <div class="section-12">
         <div class="container">
-            <div class="inner-wrap">
+            <form class="inner-wrap" id="orderForm">
                 <div class="inner-title-main">
                     Thông Tin Khách Hàng
                 </div>
                 <div class="inner-box">
                     <div class="inner-group">
-                        <input type="text" name="" id="" placeholder="Họ và tên">
+                        <input type="text" name="fullName" id="fullName" placeholder="Họ và tên *">
                     </div>
                     <div class="inner-group">
-                        <input type="number" name="" id="" placeholder="Số điện thoại">
+                        <input type="text" name="phone" id="phone" placeholder="Số điện thoại *">
                     </div>
                     <div class="inner-group inner-two-col">
-                        <textarea name="" id="" placeholder="Ghi chú"></textarea>
+                        <textarea name="note" id="" placeholder="Ghi chú"></textarea>
                     </div>
                 </div>
                 <div class="inner-title-main">
@@ -285,16 +294,16 @@
                 </div>
                 <div class="inner-lists">
                     <div class="inner-item">
-                        <input type="checkbox" name="" id="cash">
+                        <input type="radio" name="paymentMethod" id="cash" value="cash" checked>
                         <label for="cash">Thanh toán tiền mặt khi đi tour</label>
                     </div>
                     <div class="inner-item">
-                        <input type="checkbox" name="" id="momo">
+                        <input type="radio" name="paymentMethod" id="momo" value="momo">
                         <label for="momo">Ví MoMo</label>
                     </div>
                     <div class="inner-item">
-                        <input type="checkbox" name="" id="bank">
-                        <label for="bank">Chuyển khoản ngân hàng</label>
+                        <input type="radio" name="paymentMethod" id="bank" value="bank" class="bank-flag">
+                        <label for="bank" class="bank-flag">Chuyển khoản ngân hàng</label>
                     </div>
                 </div>
                 <div class="inner-info-bank">
@@ -310,7 +319,7 @@
                 <div class="inner-button">
                     <button>ĐẶT TOUR</button>
                 </div>
-            </div>
+            </form>
         </div>
      </div>
     <!-- End Section 12 -->
@@ -322,8 +331,8 @@
                 <div class="inner-text">
                     Đăng ký ngay để không bỏ lỡ các chương trình của chúng tôi
                 </div>
-                <form action="" class="inner-form">
-                    <input type="email" placeholder="Nhập email của bạn...">
+                <form action="" class="inner-form" id="emailForm">
+                    <input type="email" placeholder="Nhập email của bạn..." id="email">
                     <button>Đăng Ký Ngay</button>
                 </form>
             </div>
@@ -374,6 +383,12 @@
         <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
     </ul>
     <!-- End Box Contact -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.js"></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

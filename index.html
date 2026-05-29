@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trang chủ</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -37,6 +43,9 @@
             <div class="inner-wrap">
                 <div class="inner-icon-menu">
                     <img src="assets/images/icon-menu.svg" alt="">
+                </div>
+                <div class="box-overlay">
+                  <i class="fa-solid fa-circle-xmark"></i>
                 </div>
                 <a href="#" class="inner-logo">
                     <img src="assets/images/Logo.svg" alt="28.TRAVEL">
@@ -90,28 +99,103 @@
     <div class="section-1">
         <div class="container">
             <div class="inner-wrap">
-                <h1 class="inner-title">
+                <h1 class="inner-title" data-aos="fade-up" data-aos-duration="1000">
                     Du lịch Châu Á - Khám phá Mỹ, Úc, Âu
                     <br>
                     Đi nơi đâu bạn muốn
                 </h1>
-                <p class="inner-desc">
+                <p class="inner-desc" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
                     et dolore magna aliqua
                 </p>
-                <form action="" class="inner-form">
+                <form action="" class="inner-form" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
                     <div class="inner-box inner-location">
                         <div class="inner-input-group">
                             <img src="assets/images/icon-location.svg" alt="" class="inner-icon">
                             <input type="text" class="inner-input" placeholder="Bạn muốn đi đâu?">
                             <img src="assets/images/icon-down.svg" alt="" class="inner-down">
                         </div>
+                        <div class="inner-suggest">
+                          <div class="inner-detail">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Địa Điểm Hot
+                          </div>
+                          <div class="inner-list-tour">
+                            <div class="inner-item-tour">
+                              <img src="assets/images/blog-item-1.jpg" alt="">
+                              <div class="inner-content">
+                                <div class="inner-name">Nhật Bản</div>
+                                <div class="inner-text">50 tours</div>
+                              </div>
+                            </div>
+                            <div class="inner-item-tour">
+                              <img src="assets/images/blog-item-1.jpg" alt="">
+                              <div class="inner-content">
+                                <div class="inner-name">Nhật Bản</div>
+                                <div class="inner-text">50 tours</div>
+                              </div>
+                            </div>
+                            <div class="inner-item-tour">
+                              <img src="assets/images/blog-item-1.jpg" alt="">
+                              <div class="inner-content">
+                                <div class="inner-name">Nhật Bản</div>
+                                <div class="inner-text">50 tours</div>
+                              </div>
+                            </div>
+                            <div class="inner-item-tour">
+                              <img src="assets/images/blog-item-1.jpg" alt="">
+                              <div class="inner-content">
+                                <div class="inner-name">Nhật Bản</div>
+                                <div class="inner-text">50 tours</div>
+                              </div>
+                            </div>
+                            <div class="inner-item-tour">
+                              <img src="assets/images/blog-item-1.jpg" alt="">
+                              <div class="inner-content">
+                                <div class="inner-name">Nhật Bản</div>
+                                <div class="inner-text">50 tours</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
                     </div>
-                    <div class="inner-box">
+                    <div class="inner-box inner-quantity">
                         <div class="inner-input-group">
                             <img src="assets/images/icon-user.svg" alt="" class="inner-icon">
-                            <input type="text" class="inner-input" placeholder="Số lượng">
+                            <input type="text" class="inner-input" placeholder="Số lượng" readonly>
                             <img src="assets/images/icon-down.svg" alt="" class="inner-down">
+                        </div>
+                        <div class="inner-quantity-list">
+                          <div class="inner-item">
+                            <div class="inner-label">
+                              Người lớn
+                            </div>
+                            <div class="inner-count">
+                              <div class="inner-down">-</div>
+                              <input type="number" name="" id="" value="0" readonly>
+                              <div class="inner-up">+</div>
+                            </div>
+                          </div>
+                          <div class="inner-item">
+                            <div class="inner-label">
+                              Trẻ em
+                            </div>
+                            <div class="inner-count">
+                              <div class="inner-down">-</div>
+                              <input type="number" name="" id="" value="0" readonly>
+                              <div class="inner-up">+</div>
+                            </div>
+                          </div>
+                          <div class="inner-item">
+                            <div class="inner-label">
+                              Em bé
+                            </div>
+                            <div class="inner-count">
+                              <div class="inner-down">-</div>
+                              <input type="number" name="" id="" value="0" readonly>
+                              <div class="inner-up">+</div>
+                            </div>
+                          </div>
                         </div>
                     </div>
                     <div class="inner-box">
@@ -132,7 +216,7 @@
     <!-- End Section 1 -->
 
     <!-- Section 2 -->
-    <div class="section-2">
+    <div class="section-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
         <div class="container">
             <div class="inner-wrap">
                 <div class="inner-info">
@@ -147,15 +231,22 @@
                     <div class="inner-text-3">
                         Kết thúc sau
                     </div>
-                    <div class="inner-clock">
+                    <div class="inner-clock" clock-expire="2026-11-20T00:00:00">
                         <div class="inner-box-clock">
-                            12
+                          <div class="inner-number">00</div>
+                          <div class="inner-text">Ngày</div>
                         </div>
                         <div class="inner-box-clock">
-                            20
+                          <div class="inner-number">00</div>
+                          <div class="inner-text">Giờ</div>
                         </div>
                         <div class="inner-box-clock">
-                            30
+                          <div class="inner-number">00</div>
+                          <div class="inner-text">Phút</div>
+                        </div>
+                        <div class="inner-box-clock">
+                          <div class="inner-number">00</div>
+                          <div class="inner-text">Giây</div>
                         </div>
                     </div>
                     <div class="inner-text-4">
@@ -166,8 +257,11 @@
                     </div>
                 </div>
                 <div class="inner-list">
-                    <div class="product-item">
-                        <a href="#">
+                  <div class="swiper swiper-section-2">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="product-item">
+                          <a href="#">
                             <div class="inner-image">
                                 <img src="assets/images/product-item-1.jpg" alt="">
                             </div>
@@ -224,8 +318,261 @@
                                     </div>
                                 </div>
                             </div>
-                        </a>
+                          </a>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="product-item">
+                          <a href="#">
+                            <div class="inner-image">
+                                <img src="assets/images/product-item-1.jpg" alt="">
+                            </div>
+                            <div class="inner-discount">
+                                <i class="fa-solid fa-bolt"></i>
+                                Giảm -30%
+                            </div>
+                            <div class="inner-content">
+                                <h3 class="inner-title">
+                                    Hà Nội - Lào Cai - SaPa 4N3Đ Lorem ipsum dolor sit, amet consectetur adipisicing
+                                    elit. Quo facilis nostrum fugit odit error quas numquam, maiores porro
+                                    necessitatibus unde recusandae labore eligendi sit? Assumenda quisquam dolorem sint
+                                    ex at?
+                                </h3>
+                                <div class="inner-price">
+                                    <div class="inner-price-old">
+                                        13.650.000<span>đ</span>
+                                    </div>
+                                    <div class="inner-price-new">
+                                        2.590.000<span>đ</span>
+                                    </div>
+                                </div>
+                                <div class="inner-desc">
+                                    <div class="inner-desc-detail">
+                                        Mã Tour: <span>123456789</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Ngày Khởi Hành: <span>22/07/2024</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Thời Gian: <span>10 Ngày 9 Đêm</span>
+                                    </div>
+                                </div>
+                                <div class="inner-meta">
+                                    <div class="inner-rating">
+                                        <div class="inner-rating-star">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="inner-rating-number">
+                                            (5)
+                                        </div>
+                                    </div>
+                                    <div class="inner-stock">
+                                        <div class="inner-label">
+                                            Số chỗ còn:
+                                        </div>
+                                        <div class="inner-number">
+                                            10
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="product-item">
+                          <a href="#">
+                            <div class="inner-image">
+                                <img src="assets/images/product-item-1.jpg" alt="">
+                            </div>
+                            <div class="inner-discount">
+                                <i class="fa-solid fa-bolt"></i>
+                                Giảm -30%
+                            </div>
+                            <div class="inner-content">
+                                <h3 class="inner-title">
+                                    Hà Nội - Lào Cai - SaPa 4N3Đ Lorem ipsum dolor sit, amet consectetur adipisicing
+                                    elit. Quo facilis nostrum fugit odit error quas numquam, maiores porro
+                                    necessitatibus unde recusandae labore eligendi sit? Assumenda quisquam dolorem sint
+                                    ex at?
+                                </h3>
+                                <div class="inner-price">
+                                    <div class="inner-price-old">
+                                        13.650.000<span>đ</span>
+                                    </div>
+                                    <div class="inner-price-new">
+                                        2.590.000<span>đ</span>
+                                    </div>
+                                </div>
+                                <div class="inner-desc">
+                                    <div class="inner-desc-detail">
+                                        Mã Tour: <span>123456789</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Ngày Khởi Hành: <span>22/07/2024</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Thời Gian: <span>10 Ngày 9 Đêm</span>
+                                    </div>
+                                </div>
+                                <div class="inner-meta">
+                                    <div class="inner-rating">
+                                        <div class="inner-rating-star">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="inner-rating-number">
+                                            (5)
+                                        </div>
+                                    </div>
+                                    <div class="inner-stock">
+                                        <div class="inner-label">
+                                            Số chỗ còn:
+                                        </div>
+                                        <div class="inner-number">
+                                            10
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="product-item">
+                          <a href="#">
+                            <div class="inner-image">
+                                <img src="assets/images/product-item-1.jpg" alt="">
+                            </div>
+                            <div class="inner-discount">
+                                <i class="fa-solid fa-bolt"></i>
+                                Giảm -30%
+                            </div>
+                            <div class="inner-content">
+                                <h3 class="inner-title">
+                                    Hà Nội - Lào Cai - SaPa 4N3Đ Lorem ipsum dolor sit, amet consectetur adipisicing
+                                    elit. Quo facilis nostrum fugit odit error quas numquam, maiores porro
+                                    necessitatibus unde recusandae labore eligendi sit? Assumenda quisquam dolorem sint
+                                    ex at?
+                                </h3>
+                                <div class="inner-price">
+                                    <div class="inner-price-old">
+                                        13.650.000<span>đ</span>
+                                    </div>
+                                    <div class="inner-price-new">
+                                        2.590.000<span>đ</span>
+                                    </div>
+                                </div>
+                                <div class="inner-desc">
+                                    <div class="inner-desc-detail">
+                                        Mã Tour: <span>123456789</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Ngày Khởi Hành: <span>22/07/2024</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Thời Gian: <span>10 Ngày 9 Đêm</span>
+                                    </div>
+                                </div>
+                                <div class="inner-meta">
+                                    <div class="inner-rating">
+                                        <div class="inner-rating-star">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="inner-rating-number">
+                                            (5)
+                                        </div>
+                                    </div>
+                                    <div class="inner-stock">
+                                        <div class="inner-label">
+                                            Số chỗ còn:
+                                        </div>
+                                        <div class="inner-number">
+                                            10
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="product-item">
+                          <a href="#">
+                            <div class="inner-image">
+                                <img src="assets/images/product-item-1.jpg" alt="">
+                            </div>
+                            <div class="inner-discount">
+                                <i class="fa-solid fa-bolt"></i>
+                                Giảm -30%
+                            </div>
+                            <div class="inner-content">
+                                <h3 class="inner-title">
+                                    Hà Nội - Lào Cai - SaPa 4N3Đ Lorem ipsum dolor sit, amet consectetur adipisicing
+                                    elit. Quo facilis nostrum fugit odit error quas numquam, maiores porro
+                                    necessitatibus unde recusandae labore eligendi sit? Assumenda quisquam dolorem sint
+                                    ex at?
+                                </h3>
+                                <div class="inner-price">
+                                    <div class="inner-price-old">
+                                        13.650.000<span>đ</span>
+                                    </div>
+                                    <div class="inner-price-new">
+                                        2.590.000<span>đ</span>
+                                    </div>
+                                </div>
+                                <div class="inner-desc">
+                                    <div class="inner-desc-detail">
+                                        Mã Tour: <span>123456789</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Ngày Khởi Hành: <span>22/07/2024</span>
+                                    </div>
+                                    <div class="inner-desc-detail">
+                                        Thời Gian: <span>10 Ngày 9 Đêm</span>
+                                    </div>
+                                </div>
+                                <div class="inner-meta">
+                                    <div class="inner-rating">
+                                        <div class="inner-rating-star">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="inner-rating-number">
+                                            (5)
+                                        </div>
+                                    </div>
+                                    <div class="inner-stock">
+                                        <div class="inner-label">
+                                            Số chỗ còn:
+                                        </div>
+                                        <div class="inner-number">
+                                            10
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
                     </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                  </div>
                 </div>
             </div>
         </div>
@@ -235,15 +582,57 @@
     <!-- Section 3 -->
     <div class="section-3">
         <div class="container">
-            <h2 class="box-title">
+            <h2 class="box-title" data-aos="fade-up" data-aos-duration="1000">
                 Khuyến Mại Bùng Nổ - Đánh Tan Nóng Bức
             </h2>
-            <div class="inner-wrap">
-                <div class="inner-item">
-                    <a href="#">
+            <div class="inner-wrap" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+              <div class="swiper swiper-section-3">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
                         <img src="assets/images/banner-3.jpg" alt="">
-                    </a>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
+                        <img src="assets/images/banner-3.jpg" alt="">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
+                        <img src="assets/images/banner-3.jpg" alt="">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
+                        <img src="assets/images/banner-3.jpg" alt="">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
+                        <img src="assets/images/banner-3.jpg" alt="">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="inner-item">
+                      <a href="#">
+                        <img src="assets/images/banner-3.jpg" alt="">
+                      </a>
+                    </div>
+                  </div>
                 </div>
+                <div class="swiper-pagination"></div>
+              </div>
             </div>
         </div>
     </div>
@@ -252,10 +641,10 @@
     <!-- Section 4 -->
     <div class="section-4">
         <div class="container">
-            <h2 class="box-title">
+            <h2 class="box-title" data-aos="fade-up" data-aos-duration="1000">
                 Tour Trong Nước
             </h2>
-            <div class="inner-wrap">
+            <div class="inner-wrap" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                 <div class="product-item">
                     <a href="#">
                         <div class="inner-image">
@@ -719,7 +1108,7 @@
                     </a>
                 </div>
             </div>
-            <div class="inner-button">
+            <div class="inner-button" data-aos="fade-up" data-aos-duration="1000">
                 <a href="#" class="button-outline">
                     Xem tất cả
                 </a>
@@ -729,7 +1118,7 @@
     <!-- End Section 4 -->
 
     <!-- Section 5 -->
-    <div class="section-5">
+    <div class="section-5" data-aos="fade-up" data-aos-duration="1000">
         <div class="container">
             <a href="#" class="inner-image">
                 <img src="assets/images/banner-3.jpg" alt="">
@@ -741,10 +1130,10 @@
     <!-- Section 6 -->
     <div class="section-4">
         <div class="container">
-            <h2 class="box-title">
+            <h2 class="box-title" data-aos="fade-up" data-aos-duration="1000">
                 Tour Nước Ngoài
             </h2>
-            <div class="inner-wrap">
+            <div class="inner-wrap" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                 <div class="product-item">
                     <a href="#">
                         <div class="inner-image">
@@ -1208,7 +1597,7 @@
                     </a>
                 </div>
             </div>
-            <div class="inner-button">
+            <div class="inner-button" data-aos="fade-up" data-aos-duration="1000">
                 <a href="#" class="button-outline">
                     Xem tất cả
                 </a>
@@ -1218,7 +1607,7 @@
     <!-- End Section 6 -->
 
     <!-- Section 7 -->
-    <div class="section-5">
+    <div class="section-5" data-aos="fade-up" data-aos-duration="1000">
         <div class="container">
             <a href="#" class="inner-image">
                 <img src="assets/images/banner-2.jpg" alt="" class="image-position-top">
@@ -1230,10 +1619,10 @@
     <!-- Section 8 -->
     <div class="section-8">
         <div class="container">
-            <h2 class="box-title">
+            <h2 class="box-title" data-aos="fade-up" data-aos-duration="1000">
                 Tin Tức Mới
             </h2>
-            <div class="inner-wrap">
+            <div class="inner-wrap" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                 <div class="blog-item-1">
                     <a href="#">
                         <img src="assets/images/blog-item-1.jpg" alt="" class="inner-image">
@@ -1319,8 +1708,8 @@
                 <div class="inner-text">
                     Đăng ký ngay để không bỏ lỡ các chương trình của chúng tôi
                 </div>
-                <form action="" class="inner-form">
-                    <input type="email" placeholder="Nhập email của bạn...">
+                <form action="" class="inner-form" id="emailForm">
+                    <input type="email" placeholder="Nhập email của bạn..." id="email">
                     <button>Đăng Ký Ngay</button>
                 </form>
             </div>
@@ -1371,6 +1760,12 @@
         <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a></li>
     </ul>
     <!-- End Box Contact -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.js"></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>
